@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CineLens</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<a id="news" class="news" href="#" target="_blank" rel="noopener" hidden>CineLens was updated. See what's new &rsaquo;</a>
+<header>
+  <img src="icons/icon48.png" alt="" class="logo">
+  <div class="ttl">CineLens<small>Sharpen &amp; cinematic looks for web video</small></div>
+  <button id="pw" class="sw" role="switch" aria-label="Enable CineLens"></button>
+</header>
+
+<div class="lab">Looks</div>
+<div id="looks" class="looks"></div>
+
+<div class="row"><label for="s-int">Intensity</label><input type="range" id="s-int" min="0" max="150" step="1"><output id="o-int"></output></div>
+
+<div class="sep"></div>
+<div class="lab">Adjust</div>
+<div id="sliders"></div>
+
+<label class="check"><input type="checkbox" id="split"> Before / After line on the video</label>
+<label class="check"><input type="checkbox" id="btn"> Show the lens button on videos</label>
+
+<footer>
+  <button id="rs" class="btn">Reset</button>
+  <span class="hint">Alt+C toggles on any page</span>
+</footer>
+<div class="links"><a id="fb" href="#" target="_blank" rel="noopener">Send feedback &amp; ideas</a><span>&middot;</span><a id="rate" href="#" target="_blank" rel="noopener">Rate CineLens</a></div>
+<script src="looks.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>
