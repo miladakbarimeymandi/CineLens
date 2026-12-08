@@ -6,6 +6,18 @@ Sharpen online video in one click and add cinematic colour looks, vignette and f
 
 CineLens applies a live filter to the videos you watch in your browser. Nothing is re-encoded or uploaded: the effect is drawn on top of the video, in the page, in real time.
 
+![CineLens sharpens web video and adds cinematic colour](screenshots/01-overview.png)
+
+![Before and after comparison line](screenshots/02-before-after.png)
+
+| Crisper detail | Eight looks |
+| --- | --- |
+| ![Sharpening](screenshots/03-sharpen.png) | ![Eight colour looks](screenshots/04-looks.png) |
+
+| Fine-tune everything | Works on any site |
+| --- | --- |
+| ![Adjustment sliders](screenshots/05-fine-tune.png) | ![Works on any site](screenshots/06-any-site.png) |
+
 ## Features
 
 - **8 looks:** Original, Lucid, Cinematic, Warm Film, Vivid, Cool Moon, Vintage and Noir
@@ -47,6 +59,7 @@ content.js      Applies the filter and draws the on-video panel
 popup.html/css/js   Toolbar popup
 background.js   Shows a one-time "NEW" badge after an update
 icons/          Extension icons
+screenshots/    Images used in this README
 ```
 
 ## Contributing
